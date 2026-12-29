@@ -28,9 +28,6 @@
 
 Otherpad reads every finger on a MacBook trackpad or Magic Trackpad and maps it to an 8 × 5 grid of tools. One layout is a velocity-sensitive piano that your music software sees as a MIDI device. The others follow the app in front of you: transport keys in a DAW, a frame wheel in a video editor, push to talk in a chat.
 
-> [!NOTE]
-> The interface is in Turkish for now. English is on the way.
-
 <table>
 <tr><td align="center" width="50%"><img src="assets/piano.webp" alt="Piano layout: one octave of keys, octave strip, sustain and metronome"><br><b>Piano</b><br>88 keys, chords, sustain, velocity</td><td align="center" width="50%"><img src="assets/music.webp" alt="Music layout: shuffle, favorite, repeat, rewind, play, forward, seek and volume"><br><b>Music</b><br>Transport, seek strip, volume</td></tr>
 <tr><td align="center" width="50%"><img src="assets/video-editing.webp" alt="Video editing layout: undo, copy, paste, marker, split clip, frame wheel and play"><br><b>Video editing</b><br>Frame wheel, split, markers</td><td align="center" width="50%"><img src="assets/calculator.webp" alt="Calculator layout: digits on the trackpad"><br><b>Calculator</b><br>Tap digits, draw the operators</td></tr>
@@ -108,6 +105,8 @@ Copy, paste and delete work in every layout except the piano and the calculator.
 1. Download the DMG from **[otherpad.vercel.app](https://otherpad.vercel.app/en/)**.
 2. Drag Otherpad to Applications and open it.
 3. Turn on the Mac permission if you want shortcuts, seeking and app-aware keys.
+
+The interface is in English and Turkish. It opens in your Mac's language, and you can change it in the **Trackpad and shortcuts** tab.
 
 Otherpad checks for new versions and can install them itself. Updates are signed, and one with a wrong signature is not installed.
 
