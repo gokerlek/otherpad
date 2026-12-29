@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://otherpad.vercel.app/en/"><img src="images/hero-en.webp" width="100%" alt="Otherpad turns a Mac trackpad into a piano, a remote, a mic, an editor and a calculator"></a>
+  <a href="https://otherpad.vercel.app/en/"><img src="assets/hero.webp" width="100%" alt="Otherpad turns a Mac trackpad into a piano, a remote, a mic, an editor and a calculator"></a>
 </p>
 
 <h1 align="center">Otherpad</h1>
@@ -31,27 +31,27 @@ Otherpad reads every finger on a MacBook trackpad or Magic Trackpad and maps it 
 > [!NOTE]
 > The interface is in Turkish for now. English is on the way.
 
-|  |  |
-| :---: | :---: |
-| <img src="images/piano-en.webp" alt="Piano layout: one octave of keys, octave strip, sustain and metronome"><br>**Piano**<br>88 keys, chords, sustain, velocity | <img src="images/music-en.webp" alt="Music layout: shuffle, favorite, repeat, rewind, play, forward, seek and volume"><br>**Music**<br>Transport, seek strip, volume |
-| <img src="images/video-editing-en.webp" alt="Video editing layout: undo, copy, paste, marker, split clip, frame wheel and play"><br>**Video editing**<br>Frame wheel, split, markers | <img src="images/calculator-en.webp" alt="Calculator layout: digits on the trackpad"><br>**Calculator**<br>Tap digits, draw the operators |
+<table>
+<tr><td align="center" width="50%"><img src="assets/piano.webp" alt="Piano layout: one octave of keys, octave strip, sustain and metronome"><br><b>Piano</b><br>88 keys, chords, sustain, velocity</td><td align="center" width="50%"><img src="assets/music.webp" alt="Music layout: shuffle, favorite, repeat, rewind, play, forward, seek and volume"><br><b>Music</b><br>Transport, seek strip, volume</td></tr>
+<tr><td align="center" width="50%"><img src="assets/video-editing.webp" alt="Video editing layout: undo, copy, paste, marker, split clip, frame wheel and play"><br><b>Video editing</b><br>Frame wheel, split, markers</td><td align="center" width="50%"><img src="assets/calculator.webp" alt="Calculator layout: digits on the trackpad"><br><b>Calculator</b><br>Tap digits, draw the operators</td></tr>
+</table>
 
 ## MIDI
 
 While Otherpad is running, macOS has a virtual CoreMIDI source named **Otherpad**. There is no driver to install and no cable to plug in.
 
-| | |
-| --- | --- |
-| **Device** | Virtual CoreMIDI source, `Otherpad` |
-| **Protocol** | MIDI 1.0, channel 1 |
-| **Note range** | A0 to C8 (notes 21 to 108), one octave under your fingers at a time |
-| **Polyphony** | Chords with several fingers |
-| **Velocity** | 28 to 127, measured from finger force on a logarithmic curve. Can be calibrated to your own soft and hard strikes |
-| **Without Force Touch** | Fixed velocity of 96 |
-| **Sustain** | CC 64, from the Sustain key or <kbd>Shift</kbd> |
-| **Latency** | Measuring force adds about one trackpad frame, 8 to 10 ms |
-| **Device identity** | Keeps the same ID between launches, so music apps remember it |
-| **Not sent** | Pitch bend, mod wheel, aftertouch, MPE |
+<table>
+<tr><td><b>Device</b></td><td>Virtual CoreMIDI source, <code>Otherpad</code></td></tr>
+<tr><td><b>Protocol</b></td><td>MIDI 1.0, channel 1</td></tr>
+<tr><td><b>Note range</b></td><td>A0 to C8 (notes 21 to 108), one octave under your fingers at a time</td></tr>
+<tr><td><b>Polyphony</b></td><td>Chords with several fingers</td></tr>
+<tr><td><b>Velocity</b></td><td>28 to 127, measured from finger force on a logarithmic curve. Can be calibrated to your own soft and hard strikes</td></tr>
+<tr><td><b>Without Force Touch</b></td><td>Fixed velocity of 96</td></tr>
+<tr><td><b>Sustain</b></td><td>CC 64, from the Sustain key or <kbd>Shift</kbd></td></tr>
+<tr><td><b>Latency</b></td><td>Measuring force adds about one trackpad frame, 8 to 10 ms</td></tr>
+<tr><td><b>Device identity</b></td><td>Keeps the same ID between launches, so music apps remember it</td></tr>
+<tr><td><b>Not sent</b></td><td>Pitch bend, mod wheel, aftertouch, MPE</td></tr>
+</table>
 
 ### Set it up
 
@@ -131,11 +131,11 @@ Read the full [privacy page](https://otherpad.vercel.app/en/privacy.html).
 
 ## Compatibility
 
-| | |
-| --- | --- |
-| **macOS** | 14 or later. Developed and tested on macOS 27 with Apple silicon |
-| **Trackpad** | Built-in MacBook trackpad or Magic Trackpad. Velocity needs Force Touch |
-| **External display brightness** | Apple silicon and a display with DDC/CI turned on |
+<table>
+<tr><td><b>macOS</b></td><td>14 or later. Developed and tested on macOS 27 with Apple silicon</td></tr>
+<tr><td><b>Trackpad</b></td><td>Built-in MacBook trackpad or Magic Trackpad. Velocity needs Force Touch</td></tr>
+<tr><td><b>External display brightness</b></td><td>Apple silicon and a display with DDC/CI turned on</td></tr>
+</table>
 
 Using an Intel Mac or an earlier macOS? [Tell me how it runs](https://github.com/gokerlek/otherpad/issues).
 
@@ -177,6 +177,6 @@ Found a bug, or want keys for another app? [Open an issue](https://github.com/go
 ---
 
 <p align="center">
-  <a href="https://otherpad.vercel.app/en/"><img src="images/icon.png" width="64" alt="Otherpad icon"></a><br>
+  <a href="https://otherpad.vercel.app/en/"><img src="assets/icon.png" width="64" alt="Otherpad icon"></a><br>
   <a href="https://otherpad.vercel.app/en/"><b>otherpad.vercel.app</b></a>
 </p>
