@@ -2,6 +2,10 @@
 
 # Otherpad
 
+### 🌐 [otherpad.vercel.app](https://otherpad.vercel.app)
+
+**[English website](https://otherpad.vercel.app/en/)** · **[Türkçe site](https://otherpad.vercel.app/)**
+
 **Turn your Mac trackpad into a playable MIDI keyboard, and into shortcut keys for the app you are using.**
 
 [Download for Mac](https://otherpad.vercel.app/en/) · Free · macOS 14 or later · [Videos](https://otherpad.vercel.app/en/videos.html) · [Questions](https://otherpad.vercel.app/en/questions.html) · [Türkçe](#türkçe)
